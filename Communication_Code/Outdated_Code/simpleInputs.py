@@ -11,7 +11,8 @@ def connectSocket():
 
 def collectInputs():
     digital_Input = int(input("what degrees to set servo to? (enter integer 0-180): "))
-    return digital_Input
+    if 0 <= digital_Input and digital_Input <= 180:
+        return digital_Input
 
 def sendInputs(m):
     message = m

@@ -1,7 +1,6 @@
 import serial
 import time
 
-# Define port (use '/dev/ttyACM0' or check your port name)
 PORT = '/dev/ttyACM0'
 BAUD = 115200
 
